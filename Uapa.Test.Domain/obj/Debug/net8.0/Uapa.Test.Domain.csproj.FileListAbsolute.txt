@@ -1,0 +1,11 @@
+D:\Fuentes\PruebaUAPA\Solution UAPA\Uapa.Test.Domain\bin\Debug\net8.0\Uapa.Test.Domain.deps.json
+D:\Fuentes\PruebaUAPA\Solution UAPA\Uapa.Test.Domain\bin\Debug\net8.0\Uapa.Test.Domain.dll
+D:\Fuentes\PruebaUAPA\Solution UAPA\Uapa.Test.Domain\bin\Debug\net8.0\Uapa.Test.Domain.pdb
+D:\Fuentes\PruebaUAPA\Solution UAPA\Uapa.Test.Domain\obj\Debug\net8.0\Uapa.Test.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Fuentes\PruebaUAPA\Solution UAPA\Uapa.Test.Domain\obj\Debug\net8.0\Uapa.Test.Domain.AssemblyInfoInputs.cache
+D:\Fuentes\PruebaUAPA\Solution UAPA\Uapa.Test.Domain\obj\Debug\net8.0\Uapa.Test.Domain.AssemblyInfo.cs
+D:\Fuentes\PruebaUAPA\Solution UAPA\Uapa.Test.Domain\obj\Debug\net8.0\Uapa.Test.Domain.csproj.CoreCompileInputs.cache
+D:\Fuentes\PruebaUAPA\Solution UAPA\Uapa.Test.Domain\obj\Debug\net8.0\Uapa.Test.Domain.dll
+D:\Fuentes\PruebaUAPA\Solution UAPA\Uapa.Test.Domain\obj\Debug\net8.0\refint\Uapa.Test.Domain.dll
+D:\Fuentes\PruebaUAPA\Solution UAPA\Uapa.Test.Domain\obj\Debug\net8.0\Uapa.Test.Domain.pdb
+D:\Fuentes\PruebaUAPA\Solution UAPA\Uapa.Test.Domain\obj\Debug\net8.0\ref\Uapa.Test.Domain.dll

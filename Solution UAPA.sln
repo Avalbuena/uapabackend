@@ -1,0 +1,63 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Application", "Application", "{B426E4B7-1F88-4DE4-86CE-190E0D3FE294}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Domain", "Domain", "{2291B763-3A1E-4DE5-8A0A-0F3CD5558EF7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{3C1BE4AA-EB47-4254-94E7-96610E525BF9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentation", "{8353148E-DC58-4858-AAB1-0E677862C3D9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Uapa.Test.Domain", "Uapa.Test.Domain\Uapa.Test.Domain.csproj", "{26963977-E3CA-49CB-86DB-726778907E68}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Uapa.Test.Application", "Uapa.Test.Application\Uapa.Test.Application.csproj", "{1DF035CA-C751-48BC-908E-EF143EDB65C6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Uapa.Test.Infrastructure", "Uapa.Test.Infrastructure\Uapa.Test.Infrastructure.csproj", "{C443574E-FC1B-4812-B659-82C1CADF55CC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Uapa.Test.Api", "Uapa.Test.Api\Uapa.Test.Api.csproj", "{D43501F2-CBF4-4FDC-84A3-ACDC93FF896A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{26963977-E3CA-49CB-86DB-726778907E68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26963977-E3CA-49CB-86DB-726778907E68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26963977-E3CA-49CB-86DB-726778907E68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26963977-E3CA-49CB-86DB-726778907E68}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1DF035CA-C751-48BC-908E-EF143EDB65C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1DF035CA-C751-48BC-908E-EF143EDB65C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1DF035CA-C751-48BC-908E-EF143EDB65C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1DF035CA-C751-48BC-908E-EF143EDB65C6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C443574E-FC1B-4812-B659-82C1CADF55CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C443574E-FC1B-4812-B659-82C1CADF55CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C443574E-FC1B-4812-B659-82C1CADF55CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C443574E-FC1B-4812-B659-82C1CADF55CC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D43501F2-CBF4-4FDC-84A3-ACDC93FF896A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D43501F2-CBF4-4FDC-84A3-ACDC93FF896A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D43501F2-CBF4-4FDC-84A3-ACDC93FF896A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D43501F2-CBF4-4FDC-84A3-ACDC93FF896A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B426E4B7-1F88-4DE4-86CE-190E0D3FE294} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{2291B763-3A1E-4DE5-8A0A-0F3CD5558EF7} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{3C1BE4AA-EB47-4254-94E7-96610E525BF9} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{8353148E-DC58-4858-AAB1-0E677862C3D9} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{26963977-E3CA-49CB-86DB-726778907E68} = {2291B763-3A1E-4DE5-8A0A-0F3CD5558EF7}
+		{1DF035CA-C751-48BC-908E-EF143EDB65C6} = {B426E4B7-1F88-4DE4-86CE-190E0D3FE294}
+		{C443574E-FC1B-4812-B659-82C1CADF55CC} = {3C1BE4AA-EB47-4254-94E7-96610E525BF9}
+		{D43501F2-CBF4-4FDC-84A3-ACDC93FF896A} = {8353148E-DC58-4858-AAB1-0E677862C3D9}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0EA828FF-90B2-449F-B8D4-570C997DA15B}
+	EndGlobalSection
+EndGlobal
